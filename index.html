@@ -1,0 +1,1823 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>KG Copões | Catálogo Oficial • Espetinho do Mardônio</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter & Bebas Neue -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Bebas Neue', 'sans-serif'],
+                    },
+                    colors: {
+                        kg: {
+                            black: '#09090b',
+                            surface: '#121216',
+                            card: '#18181D',
+                            border: '#27272F',
+                            red: '#ef4444',
+                            neon: '#ef4444',
+                            gold: '#eab308',
+                            amber: '#f59e0b',
+                            goldLight: '#fef08a'
+                        }
+                    },
+                    boxShadow: {
+                        'neon': '0 0 22px rgba(239, 68, 68, 0.35)',
+                        'gold': '0 0 22px rgba(234, 179, 8, 0.25)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #09090b;
+            color: #F4F4F5;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .neon-text {
+            text-shadow: 0 0 14px rgba(239, 68, 68, 0.75);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #fef08a 0%, #eab308 50%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-border-glow {
+            border: 1px solid rgba(234, 179, 8, 0.4);
+            box-shadow: 0 4px 24px rgba(234, 179, 8, 0.12);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-kg-red selection:text-white pb-28">
+
+    <!-- Faixa Superior: Encomendas Especiais -->
+    <div class="bg-gradient-to-r from-amber-950 via-yellow-900/75 to-amber-950 border-b border-kg-gold/30 px-4 py-2 text-center">
+        <button onclick="filterCategory('encomendas')" class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-medium text-kg-goldLight hover:text-white transition">
+            <span>👑 <strong>ENCOMENDAS DE FIM DE ANO:</strong> Preços abaixo da concorrência até 23/12!</span>
+            <span class="underline font-bold text-kg-gold">Ver tabela</span>
+        </button>
+    </div>
+
+    <!-- Header Principal -->
+    <header class="sticky top-0 z-30 bg-kg-black/95 backdrop-blur-md border-b border-kg-border">
+        <div class="max-w-5xl mx-auto px-4 pt-3.5 pb-3">
+            <div class="flex items-center justify-between gap-3">
+                <!-- Logo Estilizada KG Copões com SVG Coroa -->
+                <div class="flex items-center gap-3">
+                    <div class="relative w-12 h-12 rounded-2xl bg-gradient-to-br from-kg-red via-red-700 to-amber-600 p-[1.5px] shadow-neon flex-shrink-0">
+                        <div class="w-full h-full bg-kg-surface rounded-2xl flex flex-col items-center justify-center relative overflow-hidden">
+                            <!-- Coroa SVG Dourada -->
+                            <svg class="w-4 h-3.5 text-kg-gold -mb-0.5 drop-shadow" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M5 16L3 5L8.5 10L12 4L15.5 10L21 5L19 16H5M19 19C19 19.6 18.6 20 18 20H6C5.4 20 5 19.6 5 19V18H19V19Z"/>
+                            </svg>
+                            <span class="font-display text-2xl tracking-wider leading-none text-white">KG</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <h1 class="font-display text-2xl sm:text-3xl tracking-wide text-white leading-none">
+                                KG <span class="text-kg-red neon-text">COPÕES</span>
+                            </h1>
+                            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+                                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                Aberto / Encomendas Ativas
+                            </span>
+                        </div>
+                        <p class="text-xs text-zinc-400 flex items-center gap-1.5 mt-1">
+                            <i class="fa-solid fa-location-dot text-kg-red"></i>
+                            <span>Espetinho do Mardônio • Próx. à ponte, Amanari, Maranguape-CE</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Instagram Link -->
+                <div class="flex items-center gap-2 shrink-0">
+                    <a href="https://instagram.com/kgcopoesoficial" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-kg-card border border-kg-border hover:border-kg-red text-xs font-semibold text-zinc-200 transition">
+                        <i class="fa-brands fa-instagram text-base text-pink-500"></i>
+                        <span class="hidden sm:inline">@kgcopoesoficial</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Barra de Busca em Tempo Real -->
+            <div class="mt-3 relative">
+                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-zinc-500 text-sm"></i>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    oninput="handleSearch(this.value)"
+                    placeholder="Buscar copão, kit, whisky, gin, vodka, cerveja, gelo..." 
+                    class="w-full bg-kg-surface border border-kg-border focus:border-kg-red rounded-xl pl-10 pr-10 py-2.5 text-sm text-white placeholder-zinc-500 outline-none transition"
+                >
+                <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-zinc-400 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Abas / Filtros por Categoria -->
+            <nav id="categoryNav" class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-3 pb-0.5">
+                <button onclick="filterCategory('todos')" data-cat="todos" class="cat-pill active whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-bold bg-kg-red text-white shadow-neon transition">
+                    📋 Todo Catálogo
+                </button>
+                <button onclick="filterCategory('copoes')" data-cat="copoes" class="cat-pill whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-semibold bg-kg-card text-zinc-300 border border-kg-border hover:border-zinc-600 transition">
+                    🥤 Copões 500ml
+                </button>
+                <button onclick="filterCategory('kits')" data-cat="kits" class="cat-pill whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-semibold bg-kg-card text-zinc-300 border border-kg-border hover:border-zinc-600 transition">
+                    🍾 Kits Fechados
+                </button>
+                <button onclick="filterCategory('encomendas')" data-cat="encomendas" class="cat-pill whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-semibold bg-kg-card text-kg-gold border border-kg-gold/40 hover:border-kg-gold transition">
+                    👑 Bebidas Sob Encomenda
+                </button>
+                <button onclick="filterCategory('doses')" data-cat="doses" class="cat-pill whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-semibold bg-kg-card text-zinc-300 border border-kg-border hover:border-zinc-600 transition">
+                    🥃 Doses, Gelos & Adicionais
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 pt-5 space-y-8">
+        <!-- Container Dinâmico das Categorias -->
+        <div id="catalogContainer" class="space-y-9"></div>
+
+        <!-- Estado Vazio de Busca -->
+        <div id="emptyState" class="hidden text-center py-12 px-4 rounded-2xl bg-kg-card border border-kg-border">
+            <i class="fa-solid fa-wine-bottle text-4xl text-zinc-600 mb-3"></i>
+            <h3 class="text-lg font-bold text-white">Nenhum item encontrado</h3>
+            <p class="text-sm text-zinc-400 mt-1">Tente buscar por outro nome ou volte para todo o catálogo.</p>
+            <button onclick="clearSearch(); filterCategory('todos');" class="mt-4 px-5 py-2.5 rounded-xl bg-kg-red text-white text-xs font-bold shadow-neon">
+                Mostrar Todo o Catálogo
+            </button>
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="max-w-5xl w-full mx-auto px-4 mt-12 pt-6 border-t border-kg-border text-center text-xs text-zinc-500 space-y-1.5">
+        <p class="font-bold text-zinc-300">KG COPÕES • Adega & Tabacaria (@kgcopoesoficial)</p>
+        <p>Espetinho do Mardônio • Próximo à ponte, Amanari - Maranguape, CE</p>
+        <p class="text-[11px] text-zinc-500">Venda e consumo de bebidas alcoólicas proibidos para menores de 18 anos. Beba com moderação.</p>
+    </footer>
+
+    <!-- Barra Flutuante Inferior do Carrinho -->
+    <div id="floatingCartBar" class="fixed bottom-4 left-0 right-0 z-40 px-4 transition-all duration-300 translate-y-28 opacity-0 pointer-events-none">
+        <div class="max-w-5xl mx-auto">
+            <button onclick="openCartModal()" class="w-full bg-gradient-to-r from-kg-red to-red-700 hover:from-red-500 hover:to-red-600 text-white rounded-2xl p-3.5 sm:p-4 shadow-neon flex items-center justify-between transition active:scale-[0.99]">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-black/25 flex items-center justify-center font-extrabold text-sm" id="floatingCartCount">
+                        0
+                    </div>
+                    <div class="text-left">
+                        <p class="text-xs font-medium text-red-100">Conferir sacola</p>
+                        <p class="text-sm font-bold leading-tight">Finalizar Pedido no WhatsApp ou Direct</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2.5">
+                    <span class="text-base sm:text-lg font-extrabold" id="floatingCartTotal">R$ 0,00</span>
+                    <i class="fa-solid fa-chevron-right text-sm"></i>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <!-- MODAL 1: Personalizador de Copão / Dose / Gelo -->
+    <div id="customModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/85 backdrop-blur-sm p-0 sm:p-4">
+        <div class="bg-kg-surface border border-kg-border w-full max-w-lg rounded-t-3xl sm:rounded-3xl p-5 sm:p-6 max-h-[92vh] overflow-y-auto animate-fade-in">
+            <div class="flex items-start justify-between gap-3 pb-4 border-b border-kg-border">
+                <div>
+                    <span class="inline-block px-2.5 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider bg-kg-red/20 text-kg-red mb-1">Personalizar Item</span>
+                    <h3 id="customModalTitle" class="text-lg font-bold text-white leading-snug">Nome do Produto</h3>
+                    <p id="customModalDesc" class="text-xs text-zinc-400 mt-0.5">Descrição</p>
+                </div>
+                <button onclick="closeCustomModal()" class="w-9 h-9 rounded-full bg-kg-card text-zinc-400 hover:text-white flex items-center justify-center shrink-0">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div id="customModalBody" class="py-4 space-y-5">
+                <!-- Conteúdo injetado dinamicamente -->
+            </div>
+
+            <div class="pt-4 border-t border-kg-border flex items-center justify-between gap-4">
+                <div>
+                    <span class="text-[11px] text-zinc-400 block">Valor unitário</span>
+                    <span id="customModalPrice" class="text-xl font-extrabold text-white">R$ 0,00</span>
+                </div>
+                <button onclick="confirmCustomAdd()" class="flex-1 py-3.5 px-5 rounded-xl bg-kg-red hover:bg-red-500 text-white font-bold text-sm shadow-neon transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-cart-plus"></i>
+                    Adicionar ao Pedido
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Carrinho Inteligente & Checkout -->
+    <div id="cartModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/85 backdrop-blur-sm p-0 sm:p-4">
+        <div class="bg-kg-surface border border-kg-border w-full max-w-xl rounded-t-3xl sm:rounded-3xl flex flex-col max-h-[92vh] animate-fade-in">
+            <!-- Header do Carrinho -->
+            <div class="p-5 border-b border-kg-border flex items-center justify-between">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-xl bg-kg-red/15 text-kg-red flex items-center justify-center">
+                        <i class="fa-solid fa-bag-shopping text-lg"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-bold text-white leading-none">Seu Pedido</h3>
+                        <p class="text-xs text-zinc-400 mt-1">KG Copões • Espetinho do Mardônio</p>
+                    </div>
+                </div>
+                <button onclick="closeCartModal()" class="w-9 h-9 rounded-full bg-kg-card text-zinc-400 hover:text-white flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Corpo Rolável do Carrinho -->
+            <div class="p-5 overflow-y-auto space-y-5 flex-1">
+                <!-- Lista Separada de Itens (Pronta Entrega vs Sob Encomenda) -->
+                <div id="cartItemsList" class="space-y-4"></div>
+
+                <!-- Resumo Financeiro Inteligente (Destaca Sinal de 50% se houver encomendas) -->
+                <div id="financialSummaryBox" class="bg-kg-card border border-kg-border rounded-2xl p-4 space-y-2 text-xs">
+                    <!-- Injetado via JS -->
+                </div>
+
+                <!-- Dados de Entrega / Retirada -->
+                <div class="bg-kg-card border border-kg-border rounded-2xl p-4 space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-zinc-400 flex items-center gap-1.5">
+                        <i class="fa-solid fa-motorcycle text-kg-red"></i> Modalidade de Entrega
+                    </h4>
+                    
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <button type="button" onclick="setDeliveryType('retirada')" id="btnRetirada" class="delivery-opt py-2.5 px-3 rounded-xl border border-kg-red bg-kg-red/15 text-white text-xs font-bold flex flex-col items-center gap-1 transition">
+                            <i class="fa-solid fa-store text-sm"></i>
+                            <span>Retirada no Espetinho</span>
+                        </button>
+                        <button type="button" onclick="setDeliveryType('delivery')" id="btnDelivery" class="delivery-opt py-2.5 px-3 rounded-xl border border-kg-border bg-kg-surface text-zinc-400 text-xs font-semibold flex flex-col items-center gap-1 transition">
+                            <i class="fa-solid fa-motorcycle text-sm"></i>
+                            <span>Delivery em Amanari</span>
+                        </button>
+                    </div>
+
+                    <!-- Campo de Endereço -->
+                    <div id="addressFieldWrapper" class="hidden space-y-1.5">
+                        <label class="text-xs text-zinc-300 font-medium block">Endereço completo / Referência em Amanari:</label>
+                        <input type="text" id="customerAddress" placeholder="Ex: Rua Principal, nº 120, próximo à ponte..." class="w-full bg-kg-surface border border-kg-border focus:border-kg-red rounded-xl px-3.5 py-2.5 text-xs text-white outline-none">
+                    </div>
+
+                    <!-- Nome do Cliente -->
+                    <div class="space-y-1.5">
+                        <label class="text-xs text-zinc-300 font-medium block">Seu Nome:</label>
+                        <input type="text" id="customerName" placeholder="Digite seu nome para o pedido" class="w-full bg-kg-surface border border-kg-border focus:border-kg-red rounded-xl px-3.5 py-2.5 text-xs text-white outline-none">
+                    </div>
+
+                    <!-- Forma de Pagamento -->
+                    <div class="space-y-2">
+                        <label class="text-xs text-zinc-300 font-medium block">Forma de Pagamento:</label>
+                        <div class="grid grid-cols-3 gap-2">
+                            <button type="button" onclick="setPaymentMethod('Pix')" data-pay="Pix" class="pay-opt py-2.5 px-2 rounded-xl border border-kg-red bg-kg-red/15 text-white text-xs font-bold text-center transition">
+                                <i class="fa-brands fa-pix text-emerald-400 mr-1"></i> Pix
+                            </button>
+                            <button type="button" onclick="setPaymentMethod('Dinheiro')" data-pay="Dinheiro" class="pay-opt py-2.5 px-2 rounded-xl border border-kg-border bg-kg-surface text-zinc-400 text-xs font-semibold text-center transition">
+                                <i class="fa-solid fa-money-bill-wave text-green-400 mr-1"></i> Dinheiro
+                            </button>
+                            <button type="button" onclick="setPaymentMethod('Cartão')" data-pay="Cartão" class="pay-opt py-2.5 px-2 rounded-xl border border-kg-border bg-kg-surface text-zinc-400 text-xs font-semibold text-center transition">
+                                <i class="fa-solid fa-credit-card text-blue-400 mr-1"></i> Cartão
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Campo de Troco (visível apenas se Dinheiro) -->
+                    <div id="changeFieldWrapper" class="hidden space-y-1.5">
+                        <label class="text-xs text-zinc-300 font-medium block">Precisa de troco para quanto? (Opcional)</label>
+                        <input type="text" id="customerChange" placeholder="Ex: Troco para R$ 50,00 ou Não precisa" class="w-full bg-kg-surface border border-kg-border focus:border-kg-red rounded-xl px-3.5 py-2.5 text-xs text-white outline-none">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rodapé do Carrinho: Botões de Finalização -->
+            <div class="p-5 border-t border-kg-border bg-kg-card/80 rounded-b-3xl space-y-3">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <button onclick="sendOrderWhatsApp()" class="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition active:scale-[0.99]">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        Enviar Pedido no WhatsApp
+                    </button>
+                    <button onclick="copyOrderForDirect()" class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 hover:opacity-95 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition active:scale-[0.99]">
+                        <i class="fa-brands fa-instagram text-lg"></i>
+                        Copiar Pedido p/ Direct
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="fixed top-20 left-1/2 -translate-x-1/2 z-[60] hidden items-center gap-2.5 px-4 py-3 rounded-2xl bg-zinc-900 border border-kg-red text-white text-xs sm:text-sm font-semibold shadow-2xl">
+        <i id="toastIcon" class="fa-solid fa-circle-check text-emerald-400 text-base"></i>
+        <span id="toastMessage">Mensagem</span>
+    </div>
+
+    <!-- JavaScript da Aplicação -->
+    <script>
+        // =========================================================================
+        // 1. DADOS DO CATÁLOGO OFICIAL REAJUSTADO (KG COPÕES)
+        // =========================================================================
+        const ICE_OPTIONS = [
+            "Limão",
+            "Maçã Verde",
+            "Morango",
+            "Melancia",
+            "Tradicional (Água de Coco)",
+            "Energy",
+            "Busca Brisa",
+            "Menta",
+            "Maracujá",
+            "Gelo Água"
+        ];
+
+        const GELO_UNIT_FLAVORS = [
+            "Limão",
+            "Maçã Verde",
+            "Morango",
+            "Melancia",
+            "Tradicional (Água de Coco)",
+            "Energy",
+            "Busca Brisa",
+            "Menta",
+            "Maracujá"
+        ];
+
+        const BALY_FLAVORS = [
+            "Baly Tradicional",
+            "Baly Tropical",
+            "Baly Maçã Verde",
+            "Baly Melancia",
+            "Baly Morango e Pêssego",
+            "Baly Tadaly",
+            "Baly Cereja",
+            "Baly Coco e Açaí"
+        ];
+
+        const ENERGY_DRINK_OPTIONS = [
+            { name: "Baly Tradicional", extra: 0 },
+            { name: "Baly Tropical", extra: 0 },
+            { name: "Baly Maçã Verde", extra: 0 },
+            { name: "Baly Melancia", extra: 0 },
+            { name: "Baly Morango e Pêssego", extra: 0 },
+            { name: "Baly Tadaly", extra: 0 },
+            { name: "Baly Cereja", extra: 0 },
+            { name: "Baly Coco e Açaí", extra: 0 },
+            { name: "Monster 473ml (Lata)", extra: 4.00 },
+            { name: "Red Bull 250ml (Lata)", extra: 5.00 }
+        ];
+
+        const DRINK_SUBFLAVORS = {
+            "copao-gin-invictus": [
+                "Morango com Pêssego",
+                "Melancia",
+                "Maçã Verde",
+                "Tropical",
+                "Strawberry e Vanilla",
+                "Morango",
+                "Tradicional",
+                "Abacaxi com Hortelã"
+            ],
+            "copao-brisa-magica": [
+                "Sol de Amarelo",
+                "Floresta Encantada",
+                "Lua Violeta",
+                "Dolce Spit"
+            ],
+            "copao-jack-james": [
+                "Maçã Verde",
+                "Morango",
+                "Dark Berry",
+                "Tradicional",
+                "Melancia",
+                "Tropical"
+            ]
+        };
+
+        const DOSE_50ML_PADRAO_FLAVORS = [
+            "Gin Invictus (Sabores)",
+            "Brisa Mágica (Sabores)",
+            "Jack James Whisky (Sabores)",
+            "Bob Pinga",
+            "Gin Rock's",
+            "Busca Brisa"
+        ];
+
+        const DOSE_50ML_WHISKY_VODKA_FLAVORS = [
+            "White Horse",
+            "Red Label",
+            "Absolut"
+        ];
+
+        const DOSE_50ML_PREMIUM_FLAVORS = [
+            "Tanqueray",
+            "Gold Label"
+        ];
+
+        const ENCOMENDA_SUBCATEGORIES = [
+            { id: "all", label: "Todos (138)", icon: "👑" },
+            { id: "cervejas", label: "Cervejas (55)", icon: "🍺" },
+            { id: "whiskies", label: "Whiskies (15)", icon: "🥃" },
+            { id: "vodkas", label: "Vodkas (5)", icon: "❄️" },
+            { id: "gins", label: "Gins & Mistas (12)", icon: "🍸" },
+            { id: "licores", label: "Licores & Espumantes (12)", icon: "🍾" },
+            { id: "ice_beats", label: "Ice & Beats (8)", icon: "🎧" },
+            { id: "energeticos", label: "Energéticos (6)", icon: "⚡" },
+            { id: "refrigerantes", label: "Refrigerantes & Sucos (25)", icon: "🥤" }
+        ];
+
+        const CATALOG_SECTIONS = [
+            {
+                id: "copoes",
+                title: "Copões 500ml (Pronta Entrega)",
+                subtitle: "Dose 100ml + gelo saborizado grátis (9 sabores) + energético Baly (8 sabores)",
+                icon: "fa-whiskey-glass",
+                accent: "red",
+                items: [
+                    {
+                        id: "copao-gin-invictus",
+                        name: "Copão Gin Invictus (500ml)",
+                        desc: "Escolha entre 8 sabores de Gin Invictus + Baly Sabores + Gelo Saborizado",
+                        price: 15.00,
+                        badge: "8 Sabores",
+                        badgeColor: "red",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "🍸"
+                    },
+                    {
+                        id: "copao-brisa-magica",
+                        name: "Copão Brisa Mágica (500ml)",
+                        desc: "Sol de Amarelo, Floresta Encantada, Lua Violeta ou Dolce Spit + Baly + Gelo",
+                        price: 16.00,
+                        badge: "Linha Especial",
+                        badgeColor: "red",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "✨"
+                    },
+                    {
+                        id: "copao-jack-james",
+                        name: "Copão Jack James Whisky (500ml)",
+                        desc: "Maçã Verde, Morango, Dark Berry, Tradicional, Melancia ou Tropical + Baly + Gelo",
+                        price: 16.00,
+                        badge: "6 Sabores",
+                        badgeColor: "red",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "🥃"
+                    },
+                    {
+                        id: "copao-bob-pinga",
+                        name: "Copão Bob Pinga (500ml)",
+                        desc: "Dose 100ml Bob Pinga + Baly Sabores + Gelo Saborizado",
+                        price: 15.00,
+                        badge: "Da Casa",
+                        badgeColor: "red",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "🍹"
+                    },
+                    {
+                        id: "copao-gin-rocks",
+                        name: "Copão Gin Rock's (500ml)",
+                        desc: "Dose 100ml Gin Rock's + Baly Sabores + Gelo Saborizado",
+                        price: 15.00,
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "🧊"
+                    },
+                    {
+                        id: "copao-busca-brisa",
+                        name: "Copão Busca Brisa (500ml)",
+                        desc: "Dose 100ml Busca Brisa + Baly Sabores + Gelo Saborizado",
+                        price: 16.00,
+                        badge: "Da Casa",
+                        badgeColor: "red",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "🌊"
+                    },
+                    {
+                        id: "copao-white-horse",
+                        name: "Copão White Horse (500ml)",
+                        desc: "Dose 100ml Whisky White Horse + Baly Sabores + Gelo Saborizado",
+                        price: 22.00,
+                        badge: "Whisky",
+                        badgeColor: "gold",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "🐎"
+                    },
+                    {
+                        id: "copao-red-label",
+                        name: "Copão Red Label (500ml)",
+                        desc: "Dose 100ml Johnnie Walker Red Label + Baly Sabores + Gelo Saborizado",
+                        price: 25.00,
+                        badge: "Whisky",
+                        badgeColor: "gold",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "👑"
+                    },
+                    {
+                        id: "copao-absolut",
+                        name: "Copão Absolut (500ml)",
+                        desc: "Dose 100ml Vodka Absolut + Baly Sabores + Gelo Saborizado",
+                        price: 25.00,
+                        badge: "Vodka",
+                        badgeColor: "gold",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "❄️"
+                    },
+                    {
+                        id: "copao-tanqueray",
+                        name: "Copão Tanqueray (500ml)",
+                        desc: "Dose 100ml Gin Tanqueray + Baly Sabores + Gelo Saborizado",
+                        price: 28.00,
+                        badge: "Gin Importado",
+                        badgeColor: "gold",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "🌿"
+                    },
+                    {
+                        id: "copao-gold-label",
+                        name: "Copão Gold Label (500ml)",
+                        desc: "Dose 100ml Johnnie Walker Gold Label + Gelo Saborizado + Energético",
+                        price: 38.00,
+                        badge: "Reserva Ouro",
+                        badgeColor: "gold",
+                        type: "copao",
+                        isEncomenda: false,
+                        icon: "🏆"
+                    }
+                ]
+            },
+            {
+                id: "kits",
+                title: "Kits Fechados (Garrafa + Baly 2L + 4 Gelos Saborizados)",
+                subtitle: "Escolha o sabor do Baly 2L e dos 4 gelos saborizados na hora de adicionar",
+                icon: "fa-box-open",
+                accent: "red",
+                items: [
+                    {
+                        id: "kit-gin-invictus",
+                        name: "Kit Gin Invictus 900ml",
+                        desc: "1 Garrafa Gin Invictus 900ml + 1 Baly 2L (Escolha o sabor) + 4 Gelos Saborizados",
+                        price: 55.00,
+                        type: "kit",
+                        isEncomenda: false,
+                        icon: "🍾"
+                    },
+                    {
+                        id: "kit-bob-pinga",
+                        name: "Kit Bob Pinga 975ml",
+                        desc: "1 Garrafa Bob Pinga 975ml + 1 Baly 2L (Escolha o sabor) + 4 Gelos Saborizados",
+                        price: 62.00,
+                        type: "kit",
+                        isEncomenda: false,
+                        icon: "🍾"
+                    },
+                    {
+                        id: "kit-busca-brisa",
+                        name: "Kit Busca Brisa 1L",
+                        desc: "1 Garrafa Busca Brisa 1L + 1 Baly 2L (Escolha o sabor) + 4 Gelos Saborizados",
+                        price: 72.00,
+                        type: "kit",
+                        isEncomenda: false,
+                        icon: "🍾"
+                    },
+                    {
+                        id: "kit-white-horse",
+                        name: "Kit White Horse 1L",
+                        desc: "1 Garrafa Whisky White Horse 1L + 1 Baly 2L (Escolha o sabor) + 4 Gelos Saborizados",
+                        price: 98.00,
+                        badge: "Whisky",
+                        badgeColor: "gold",
+                        type: "kit",
+                        isEncomenda: false,
+                        icon: "🐎"
+                    },
+                    {
+                        id: "kit-red-label",
+                        name: "Kit Red Label 1L",
+                        desc: "1 Garrafa Johnnie Walker Red Label 1L + 1 Baly 2L (Escolha o sabor) + 4 Gelos Saborizados",
+                        price: 125.00,
+                        badge: "Whisky",
+                        badgeColor: "gold",
+                        type: "kit",
+                        isEncomenda: false,
+                        icon: "👑"
+                    },
+                    {
+                        id: "kit-tanqueray",
+                        name: "Kit Tanqueray 750ml",
+                        desc: "1 Garrafa Gin Tanqueray 750ml + 1 Baly 2L (Escolha o sabor) + 4 Gelos Saborizados",
+                        price: 145.00,
+                        badge: "Gin Importado",
+                        badgeColor: "gold",
+                        type: "kit",
+                        isEncomenda: false,
+                        icon: "🌿"
+                    },
+                    {
+                        id: "kit-gold-label",
+                        name: "Kit Gold Label Reserve 750ml",
+                        desc: "1 Garrafa Johnnie Walker Gold Label Reserve 750ml + 1 Baly 2L + 4 Gelos Saborizados",
+                        price: 290.00,
+                        badge: "Reserva Ouro",
+                        badgeColor: "gold",
+                        type: "kit",
+                        isEncomenda: false,
+                        icon: "🏆"
+                    }
+                ]
+            },
+            {
+                id: "encomendas",
+                title: "Bebidas Sob Encomenda (138 Itens)",
+                subtitle: "Tabela completa para festas e fim de ano • Reserva com sinal de 50% via Pix",
+                icon: "fa-crown",
+                accent: "gold",
+                showBanner: true,
+                items: [
+                    // CERVEJAS (55 itens)
+                    { id: "enc-amstel-300ret", name: "Amstel 300ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 300ml", price: 75.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-amstel-350", name: "Amstel 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 51.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-amstel-600ret", name: "Amstel 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 175.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-praya-355", name: "Praya 355ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 355ml", price: 175.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🌴" },
+                    { id: "enc-antarctica-350", name: "Antarctica Pilsen 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 57.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-bohemia-300ret", name: "Bohemia 300ml Retornável (Cx 23 un.)", desc: "Caixa fechada com 23 garrafas retornáveis 300ml", price: 75.00, subcat: "cervejas", badge: "Cx 23 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-bohemia-350", name: "Bohemia 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 49.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-bohemia-600ret", name: "Bohemia 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 189.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-brahma-chopp-300ret", name: "Brahma Chopp 300ml Retornável (Cx 23 un.)", desc: "Caixa fechada com 23 garrafas retornáveis 300ml", price: 75.00, subcat: "cervejas", badge: "Cx 23 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-brahma-chopp-350", name: "Brahma Chopp 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 51.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-brahma-dm-300ret", name: "Brahma Duplo Malte 300ml Retornável (Cx 23 un.)", desc: "Caixa fechada com 23 garrafas retornáveis 300ml", price: 81.00, subcat: "cervejas", badge: "Cx 23 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-brahma-dm-350", name: "Brahma Duplo Malte 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 58.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-brahma-dm-600ret", name: "Brahma Duplo Malte 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 193.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-budweiser-269", name: "Budweiser 269ml Lata (Cx 15 un.)", desc: "Caixa fechada com 15 latas de 269ml", price: 60.00, subcat: "cervejas", badge: "Cx 15 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-budweiser-350", name: "Budweiser 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 58.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-budweiser-330", name: "Budweiser 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml", price: 153.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-budweiser-zero-330", name: "Budweiser Zero 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml Zero Álcool", price: 160.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-budweiser-600ret", name: "Budweiser 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 202.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-corona-350", name: "Corona Extra 350ml Lata (Cx 8 un.)", desc: "Caixa fechada com 8 latas de 350ml", price: 54.00, subcat: "cervejas", badge: "Cx 8 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍋" },
+                    { id: "enc-corona-zero-330", name: "Corona Extra Zero 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml Zero Álcool", price: 193.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍋" },
+                    { id: "enc-corona-330", name: "Corona Extra 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml", price: 193.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍋" },
+                    { id: "enc-devassa-300ret", name: "Devassa 300ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 300ml", price: 67.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-devassa-350", name: "Devassa 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 44.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-devassa-600ret", name: "Devassa 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 160.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-eisenbahn-350", name: "Eisenbahn Pilsen 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 54.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-eisenbahn-355", name: "Eisenbahn Pilsen 355ml Long Neck (Cx 12 un.)", desc: "Caixa fechada com 12 garrafas Long Neck 355ml", price: 58.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-heineken-zero-350", name: "Heineken Zero 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml Zero Álcool", price: 77.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-heineken-350", name: "Heineken 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 75.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-heineken-zero-330", name: "Heineken Zero 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml Zero Álcool", price: 175.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-heineken-330", name: "Heineken 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml", price: 175.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-heineken-600ret", name: "Heineken 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 268.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-heineken-600desc", name: "Heineken 600ml Descartável (Cx 12 un.)", desc: "Caixa fechada com 12 garrafas 600ml descartáveis (sem casco)", price: 146.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍾" },
+                    { id: "enc-itaipava-350", name: "Itaipava 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 41.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-lokal-350", name: "Lokal 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 36.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-michelob-350", name: "Michelob Ultra 350ml Lata (Cx 8 un.)", desc: "Caixa fechada com 8 latas de 350ml", price: 50.00, subcat: "cervejas", badge: "Cx 8 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-michelob-330", name: "Michelob Ultra 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml", price: 177.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-original-300ret", name: "Original 300ml Retornável (Cx 23 un.)", desc: "Caixa fechada com 23 garrafas retornáveis 300ml", price: 87.00, subcat: "cervejas", badge: "Cx 23 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-original-350", name: "Original 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 67.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-original-600ret", name: "Original 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 229.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-petra-350", name: "Petra 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 45.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-skol-269", name: "Skol 269ml Lata (Cx 15 un.)", desc: "Caixa fechada com 15 latas de 269ml", price: 58.00, subcat: "cervejas", badge: "Cx 15 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-skol-300ret", name: "Skol 300ml Retornável (Cx 23 un.)", desc: "Caixa fechada com 23 garrafas retornáveis 300ml", price: 75.00, subcat: "cervejas", badge: "Cx 23 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-skol-350", name: "Skol 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 52.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-skol-473", name: "Skol 473ml Latão (Cx 12 un.)", desc: "Caixa fechada com 12 latões de 473ml", price: 69.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-skol-600ret", name: "Skol 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 181.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-spaten-350", name: "Spaten 350ml Lata (Cx 12 un.)", desc: "Caixa fechada com 12 latas de 350ml", price: 60.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-spaten-330", name: "Spaten 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml", price: 160.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-spaten-600ret", name: "Spaten 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 229.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-spaten-600desc", name: "Spaten 600ml Descartável (Cx 12 un.)", desc: "Caixa fechada com 12 garrafas 600ml descartáveis", price: 131.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍾" },
+                    { id: "enc-stella-350", name: "Stella Artois 350ml Lata (Cx 8 un.)", desc: "Caixa fechada com 8 latas de 350ml", price: 52.00, subcat: "cervejas", badge: "Cx 8 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥫" },
+                    { id: "enc-stella-pure-350", name: "Stella Pure Gold 350ml Lata (Cx 8 un.)", desc: "Caixa fechada com 8 latas de 350ml", price: 60.00, subcat: "cervejas", badge: "Cx 8 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "✨" },
+                    { id: "enc-stella-pure-330", name: "Stella Pure Gold 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml", price: 193.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "✨" },
+                    { id: "enc-stella-330", name: "Stella Artois 330ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 330ml", price: 170.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-stella-600ret", name: "Stella Artois 600ml Retornável (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas retornáveis 600ml", price: 250.00, subcat: "cervejas", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍺" },
+                    { id: "enc-stella-600desc", name: "Stella Artois 600ml Descartável (Cx 12 un.)", desc: "Caixa fechada com 12 garrafas 600ml descartáveis", price: 140.00, subcat: "cervejas", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍾" },
+
+                    // WHISKIES (15 itens)
+                    { id: "enc-black-white", name: "Black & White 1L", desc: "Whisky Escocês 1 Litro • Garrafa lacrada", price: 65.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥃" },
+                    { id: "enc-white-horse", name: "White Horse 1L", desc: "Whisky Escocês Cavalo Branco 1 Litro • Garrafa lacrada", price: 72.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🐎" },
+                    { id: "enc-ballantines-8", name: "Ballantine's 8 Anos 1L", desc: "Whisky Escocês Finest 8 Anos 1 Litro • Garrafa lacrada", price: 86.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥃" },
+                    { id: "enc-red-label", name: "Johnnie Walker Red Label 1L", desc: "Whisky Escocês 1 Litro • Garrafa lacrada", price: 95.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥃" },
+                    { id: "enc-chivas-12", name: "Chivas Regal 12 Anos 1L", desc: "Whisky Blended Scotch 12 Anos 1 Litro • Garrafa lacrada", price: 133.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥃" },
+                    { id: "enc-old-parr", name: "Old Parr 12 Anos 1L", desc: "Whisky Escocês 12 Anos 1 Litro • Garrafa lacrada", price: 137.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥃" },
+                    { id: "enc-jack-daniels", name: "Jack Daniel's N°7 / Fire / Honey 1L", desc: "Tennessee Whiskey 1 Litro • Informe N°7, Fire ou Honey nas obs.", price: 145.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🎸" },
+                    { id: "enc-jack-apple", name: "Jack Daniel's Apple 1L", desc: "Tennessee Apple 1 Litro • Garrafa lacrada", price: 152.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍏" },
+                    { id: "enc-black-label", name: "Johnnie Walker Black Label 1L", desc: "Whisky Escocês 12 Anos 1 Litro • Garrafa lacrada", price: 164.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥃" },
+                    { id: "enc-buchanans", name: "Buchanan's 12 Anos 1L", desc: "Whisky Escocês Deluxe 12 Anos 1 Litro • Garrafa lacrada", price: 179.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥃" },
+                    { id: "enc-gold-label-blended", name: "Johnnie Walker Gold Label Blended 750ml", desc: "Whisky Escocês Gold Label Blended 750ml • Garrafa lacrada", price: 246.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🏆" },
+                    { id: "enc-gold-label", name: "Johnnie Walker Gold Label Reserve 750ml", desc: "Whisky Escocês Gold Label Reserve 750ml • Garrafa lacrada", price: 259.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🏆" },
+                    { id: "enc-green-label", name: "Johnnie Walker Green Label 750ml", desc: "Whisky Blended Malt 15 Anos 750ml • Garrafa lacrada", price: 465.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍀" },
+                    { id: "enc-jw-18-anos", name: "Johnnie Walker 18 Anos 750ml", desc: "Whisky Escocês envelhecido 18 Anos 750ml • Garrafa lacrada", price: 536.00, subcat: "whiskies", badge: "Whisky", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "👑" },
+                    { id: "enc-royal-salute", name: "Royal Salute 21 Anos 700ml", desc: "Whisky Super Premium 21 Anos 700ml • Edição de luxo", price: 893.00, subcat: "whiskies", badge: "Luxo 21 Anos", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "💎" },
+
+                    // VODKAS (5 itens)
+                    { id: "enc-orloff", name: "Orloff 1L", desc: "Vodka 5x Destilada 1 Litro • Garrafa lacrada", price: 37.00, subcat: "vodkas", badge: "Vodka", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍾" },
+                    { id: "enc-smirnoff", name: "Smirnoff 998ml", desc: "Vodka Triplamente Destilada 998ml • Garrafa lacrada", price: 41.00, subcat: "vodkas", badge: "Vodka", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍾" },
+                    { id: "enc-absolut", name: "Absolut Vodka 1L", desc: "Vodka Sueca Original 1 Litro • Garrafa lacrada", price: 98.00, subcat: "vodkas", badge: "Vodka", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "❄️" },
+                    { id: "enc-grey-goose", name: "Grey Goose 700ml", desc: "Vodka Francesa Super Premium 700ml • Garrafa lacrada", price: 158.00, subcat: "vodkas", badge: "Vodka Premium", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🦢" },
+                    { id: "enc-ciroc", name: "Cîroc 750ml", desc: "Vodka Francesa destilada de uvas 750ml • Garrafa lacrada", price: 158.00, subcat: "vodkas", badge: "Vodka Premium", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍇" },
+
+                    // GINS & MISTAS (12 itens)
+                    { id: "enc-gin-invictus", name: "Gin Invictus 900ml", desc: "Gin Invictus Sabores 900ml • Garrafa lacrada", price: 30.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍸" },
+                    { id: "enc-bob-pinga", name: "Bob Pinga 975ml", desc: "Bebida Mista Bob Pinga 975ml • Garrafa lacrada", price: 37.00, subcat: "gins", badge: "Mista", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍹" },
+                    { id: "enc-gin-rocks", name: "Gin Rock's 1L", desc: "Gin Rock's Sabores 1 Litro • Garrafa lacrada", price: 37.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍸" },
+                    { id: "enc-gin-intencion", name: "Gin Intencion 900ml", desc: "Gin Intencion 900ml • Garrafa lacrada", price: 37.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍸" },
+                    { id: "enc-busca-brisa", name: "Busca Brisa 1L", desc: "Bebida Mista Busca Brisa 1 Litro • Garrafa lacrada", price: 48.00, subcat: "gins", badge: "Mista", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🌊" },
+                    { id: "enc-gordons", name: "Gin Gordon's 750ml", desc: "London Dry Gin 750ml • Garrafa lacrada", price: 76.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍸" },
+                    { id: "enc-gordons-pink", name: "Gin Gordon's Pink 700ml", desc: "Premium Pink Distilled Gin 700ml • Garrafa lacrada", price: 86.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍓" },
+                    { id: "enc-beefeater", name: "Gin Beefeater 750ml", desc: "London Dry Gin 750ml • Garrafa lacrada", price: 92.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍸" },
+                    { id: "enc-beefeater-pink", name: "Gin Beefeater Pink 750ml", desc: "London Pink Strawberry Gin 750ml • Garrafa lacrada", price: 95.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍓" },
+                    { id: "enc-bulldog", name: "Gin Bulldog 750ml", desc: "London Dry Gin 750ml • Garrafa lacrada", price: 105.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🖤" },
+                    { id: "enc-bombay", name: "Gin Bombay Sapphire 750ml", desc: "London Dry Gin 750ml • Garrafa lacrada", price: 108.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "💎" },
+                    { id: "enc-tanqueray", name: "Gin Tanqueray 750ml", desc: "London Dry Gin 750ml • Garrafa lacrada", price: 111.00, subcat: "gins", badge: "Gin", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🌿" },
+
+                    // LICORES & ESPUMANTES (12 itens)
+                    { id: "enc-dreher", name: "Conhaque Dreher 900ml", desc: "Conhaque Dreher tradicional 900ml • Garrafa lacrada", price: 24.00, subcat: "licores", badge: "Conhaque", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥃" },
+                    { id: "enc-sao-joao-barra", name: "Conhaque São João da Barra 900ml", desc: "Conhaque São João da Barra 900ml • Garrafa lacrada", price: 24.00, subcat: "licores", badge: "Conhaque", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥃" },
+                    { id: "enc-salton-brut", name: "Salton Brut 750ml", desc: "Espumante Salton Brut 750ml • Garrafa lacrada", price: 52.00, subcat: "licores", badge: "Espumante", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥂" },
+                    { id: "enc-aperol", name: "Aperol 750ml", desc: "Aperitivo Italiano para Spritz 750ml • Garrafa lacrada", price: 59.00, subcat: "licores", badge: "Aperitivo", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍊" },
+                    { id: "enc-campari", name: "Campari 998ml", desc: "Bitter Aperitivo Italiano 998ml • Garrafa lacrada", price: 65.00, subcat: "licores", badge: "Aperitivo", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍷" },
+                    { id: "enc-licor-stock", name: "Licor Stock 720ml", desc: "Licor Stock Sabores (Curaçau Blue, Menta, Pêssego, etc.) 720ml", price: 72.00, subcat: "licores", badge: "Licor", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍹" },
+                    { id: "enc-chandon-750", name: "Chandon Brut / Brut Rosé 750ml", desc: "Espumante Chandon 750ml • Informe Brut ou Rosé nas obs.", price: 114.00, subcat: "licores", badge: "Espumante", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍾" },
+                    { id: "enc-amarula", name: "Licor Amarula 750ml", desc: "Licor Cremoso Sul-Africano 750ml • Garrafa lacrada", price: 126.00, subcat: "licores", badge: "Licor", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🐘" },
+                    { id: "enc-ballena", name: "Ballena Morango / Chocolate 750ml", desc: "Licor Cremoso Tequila e Morango ou Chocolate 750ml", price: 145.00, subcat: "licores", badge: "Licor", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍓" },
+                    { id: "enc-chandon-15l", name: "Chandon Brut / Brut Rosé 1,5L", desc: "Espumante Chandon Magnum 1,5 Litros • Informe Brut ou Rosé nas obs.", price: 152.00, subcat: "licores", badge: "Espumante 1,5L", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥂" },
+                    { id: "enc-frangelico", name: "Licor Frangelico 700ml", desc: "Licor Italiano de Avelã 700ml • Garrafa lacrada", price: 152.00, subcat: "licores", badge: "Licor", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🌰" },
+                    { id: "enc-licor-43", name: "Licor 43 700ml", desc: "Licor Espanhol Original 700ml • Garrafa lacrada", price: 167.00, subcat: "licores", badge: "Licor", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "✨" },
+
+                    // ICE & BEATS (8 itens)
+                    { id: "enc-beats-gt", name: "Skol Beats GT 269ml Lata (Cx 8 un.)", desc: "Caixa fechada com 8 latas de 269ml", price: 57.00, subcat: "ice_beats", badge: "Cx 8 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🎧" },
+                    { id: "enc-beats-tropical", name: "Skol Beats Tropical 269ml Lata (Cx 8 un.)", desc: "Caixa fechada com 8 latas de 269ml", price: 57.00, subcat: "ice_beats", badge: "Cx 8 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🎧" },
+                    { id: "enc-beats-green", name: "Skol Beats Green Mix 269ml Lata (Cx 8 un.)", desc: "Caixa fechada com 8 latas de 269ml", price: 57.00, subcat: "ice_beats", badge: "Cx 8 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🎧" },
+                    { id: "enc-beats-red", name: "Skol Beats Red Mix 269ml Lata (Cx 8 un.)", desc: "Caixa fechada com 8 latas de 269ml", price: 57.00, subcat: "ice_beats", badge: "Cx 8 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🎧" },
+                    { id: "enc-beats-senses", name: "Skol Beats Senses 269ml Lata (Cx 8 un.)", desc: "Caixa fechada com 8 latas de 269ml", price: 57.00, subcat: "ice_beats", badge: "Cx 8 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🎧" },
+                    { id: "enc-cabare-ice", name: "Cabaré Ice Limão / Fruit Mix 275ml Long Neck (Cx 12 un.)", desc: "Caixa fechada com 12 garrafas Long Neck 275ml", price: 93.00, subcat: "ice_beats", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍋" },
+                    { id: "enc-smirnoff-ice-lata", name: "Smirnoff Ice 269ml Lata (Cx 24 un.)", desc: "Caixa fechada com 24 latas de 269ml", price: 131.00, subcat: "ice_beats", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "❄️" },
+                    { id: "enc-smirnoff-ice-ln", name: "Smirnoff Ice 275ml Long Neck (Cx 24 un.)", desc: "Caixa fechada com 24 garrafas Long Neck 275ml", price: 164.00, subcat: "ice_beats", badge: "Cx 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "❄️" },
+
+                    // ENERGÉTICOS (6 itens)
+                    { id: "enc-night-power", name: "Energético Night Power 2L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 2 Litros", price: 58.00, subcat: "energeticos", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🔋" },
+                    { id: "enc-monster-473", name: "Energético Monster Sabores 473ml (Fardo 6 un.)", desc: "Fardo fechado com 6 latas de 473ml", price: 69.00, subcat: "energeticos", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🦖" },
+                    { id: "enc-baly-2l", name: "Energético Baly Sabores 2L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 2 Litros", price: 86.00, subcat: "energeticos", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🔋" },
+                    { id: "enc-redbull-normal", name: "Red Bull 250ml Normal (Fardo 24 un.)", desc: "Fardo fechado com 24 latas de 250ml", price: 217.00, subcat: "energeticos", badge: "Fardo 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "⚡" },
+                    { id: "enc-redbull-sf", name: "Red Bull Sugar Free 250ml (Fardo 24 un.)", desc: "Fardo fechado com 24 latas de 250ml sem açúcar", price: 217.00, subcat: "energeticos", badge: "Fardo 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "⚡" },
+                    { id: "enc-redbull-sabores", name: "Red Bull Melancia e Tropical 250ml (Fardo 24 un.)", desc: "Fardo fechado com 24 latas de 250ml", price: 217.00, subcat: "energeticos", badge: "Fardo 24 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "⚡" },
+
+                    // REFRIGERANTES & SUCOS (25 itens)
+                    { id: "enc-schweppes-citrus", name: "Schweppes Citrus 350ml Lata (Fardo 6 un.)", desc: "Fardo fechado com 6 latas de 350ml", price: 28.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-schweppes-tonica", name: "Schweppes Tônica 350ml Lata (Fardo 6 un.)", desc: "Fardo fechado com 6 latas de 350ml", price: 28.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-sprite-fanta-250", name: "Sprite / Fanta Laranja e Uva 250ml (Fardo 12 un.)", desc: "Fardo fechado com 12 unidades de 250ml", price: 32.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-guarana-pepsi-200", name: "Guaraná Antarctica / Pepsi 200ml (Fardo 12 un.)", desc: "Fardo fechado com 12 unidades de 200ml", price: 32.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-sao-geraldo-250", name: "São Geraldo 250ml (Fardo 12 un.)", desc: "Fardo fechado com 12 unidades de 250ml", price: 33.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-coca-250", name: "Coca-Cola Original / Zero 250ml (Fardo 12 un.)", desc: "Fardo fechado com 12 unidades de 250ml", price: 38.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-guarana-350", name: "Guaraná Antarctica Original e Zero 350ml Lata (Fardo 12 un.)", desc: "Fardo fechado com 12 latas de 350ml", price: 41.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-pepsi-350", name: "Pepsi Original e Black 350ml Lata (Fardo 12 un.)", desc: "Fardo fechado com 12 latas de 350ml", price: 41.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-fanta-sprite-350", name: "Fanta Laranja/Uva / Sprite 350ml Lata (Fardo 12 un.)", desc: "Fardo fechado com 12 latas de 350ml", price: 44.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-sao-geraldo-350", name: "São Geraldo 350ml Lata (Fardo 12 un.)", desc: "Fardo fechado com 12 latas de 350ml", price: 48.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-sao-geraldo-1l", name: "São Geraldo 1L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 1 Litro", price: 49.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-tonica-350", name: "Tônica Antarctica Original e Zero 350ml Lata (Fardo 12 un.)", desc: "Fardo fechado com 12 latas de 350ml", price: 50.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-coca-1l", name: "Coca-Cola Original / Zero 1L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 1 Litro", price: 52.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-coca-350", name: "Coca-Cola Original e Zero 350ml Lata (Fardo 12 un.)", desc: "Fardo fechado com 12 latas de 350ml", price: 52.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-coca-15l", name: "Coca-Cola Original / Zero 1,5L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 1,5 Litros", price: 58.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-tampico-2l", name: "Tampico 2L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 2 Litros", price: 58.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍊" },
+                    { id: "enc-h2oh-500", name: "H2OH Limão e Limoneto 500ml (Fardo 12 un.)", desc: "Fardo fechado com 12 garrafas de 500ml", price: 62.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🍋" },
+                    { id: "enc-sprite-fanta-2l", name: "Sprite / Fanta Laranja e Uva 2L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 2 Litros", price: 63.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-guarana-pepsi-2l", name: "Guaraná Antarctica / Pepsi Normal e Zero 2L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 2 Litros", price: 63.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-coca-1l-ret", name: "Coca-Cola 1L Retornável (Cx 12 un.)", desc: "Caixa fechada com 12 garrafas retornáveis 1 Litro", price: 64.00, subcat: "refrigerantes", badge: "Cx 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-coca-600", name: "Coca-Cola Original / Zero 600ml (Fardo 12 un.)", desc: "Fardo fechado com 12 garrafas de 600ml", price: 65.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-guarana-pepsi-1l", name: "Guaraná Antarctica Normal/Zero / Pepsi 1L (Fardo 12 un.)", desc: "Fardo fechado com 12 garrafas de 1 Litro", price: 68.00, subcat: "refrigerantes", badge: "Fardo 12 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-sao-geraldo-2l", name: "São Geraldo 2L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 2 Litros", price: 72.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-coca-2l", name: "Coca-Cola Original / Zero 2L (Fardo 6 un.)", desc: "Fardo fechado com 6 garrafas de 2 Litros", price: 74.00, subcat: "refrigerantes", badge: "Fardo 6 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" },
+                    { id: "enc-coca-2l-ret", name: "Coca-Cola 2L Retornável (Cx 9 un.)", desc: "Caixa fechada com 9 garrafas retornáveis 2 Litros", price: 82.00, subcat: "refrigerantes", badge: "Cx 9 un.", badgeColor: "gold", type: "simple", isEncomenda: true, icon: "🥤" }
+                ]
+            },
+            {
+                id: "doses",
+                title: "Doses 50ml, Gelos & Adicionais",
+                subtitle: "Todos os 9 sabores de gelo, 8 sabores de Baly 2L, doses avulsas e descartáveis",
+                icon: "fa-cubes-stacked",
+                accent: "red",
+                items: [
+                    {
+                        id: "dose-50ml-padrao",
+                        name: "Dose Padrão 50ml (Invictus, Brisa Mágica, Jack James, Bob Pinga, Rock's, Busca Brisa)",
+                        desc: "Escolha o destilado de 50ml na hora de adicionar",
+                        price: 5.00,
+                        type: "dose-padrao",
+                        isEncomenda: false,
+                        icon: "🥃"
+                    },
+                    {
+                        id: "dose-50ml-whisky-vodka",
+                        name: "Dose Whisky / Vodka 50ml (White Horse, Red Label, Absolut)",
+                        desc: "Escolha entre White Horse, Red Label ou Absolut (50ml)",
+                        price: 8.00,
+                        badge: "Whisky / Vodka",
+                        badgeColor: "gold",
+                        type: "dose-whisky-vodka",
+                        isEncomenda: false,
+                        icon: "🐎"
+                    },
+                    {
+                        id: "dose-50ml-premium",
+                        name: "Dose Premium 50ml (Tanqueray / Gold Label)",
+                        desc: "Escolha entre Gin Tanqueray ou Whisky Gold Label (50ml)",
+                        price: 12.00,
+                        badge: "Premium",
+                        badgeColor: "gold",
+                        type: "dose-premium",
+                        isEncomenda: false,
+                        icon: "👑"
+                    },
+                    {
+                        id: "gelo-saborizado-un",
+                        name: "Gelo Saborizado Avulso (9 Sabores)",
+                        desc: "Limão, Maçã Verde, Morango, Melancia, Tradicional (Água de Coco), Energy, Busca Brisa, Menta ou Maracujá",
+                        price: 4.00,
+                        badge: "9 Sabores",
+                        badgeColor: "red",
+                        type: "ice-unit",
+                        isEncomenda: false,
+                        icon: "🧊"
+                    },
+                    {
+                        id: "baly-2l-gelado",
+                        name: "Energético Baly 2L Gelado (8 Sabores)",
+                        desc: "Tradicional, Tropical, Maçã Verde, Melancia, Morango e Pêssego, Tadaly, Cereja ou Coco e Açaí",
+                        price: 16.00,
+                        badge: "8 Sabores",
+                        badgeColor: "red",
+                        type: "baly-unit",
+                        isEncomenda: false,
+                        icon: "🔋"
+                    },
+                    {
+                        id: "redbull-lata-gelado",
+                        name: "Red Bull 250ml Gelado (Unidade)",
+                        desc: "Lata 250ml trincando de gelada • Pronta entrega",
+                        price: 11.00,
+                        type: "simple",
+                        isEncomenda: false,
+                        icon: "⚡"
+                    },
+                    {
+                        id: "monster-473-gelado",
+                        name: "Monster 473ml Gelado (Unidade)",
+                        desc: "Latão 473ml trincando de gelado • Pronta entrega",
+                        price: 13.00,
+                        type: "simple",
+                        isEncomenda: false,
+                        icon: "🦖"
+                    },
+                    {
+                        id: "copo-canudo",
+                        name: "Copo 500ml + Canudo Extra",
+                        desc: "Copo resistente 500ml acompanhado de canudo",
+                        price: 1.50,
+                        type: "simple",
+                        isEncomenda: false,
+                        icon: "🥤"
+                    }
+                ]
+            }
+        ];
+
+        // =========================================================================
+        // 2. ESTADO DA APLICAÇÃO
+        // =========================================================================
+        let state = {
+            activeCategory: 'todos',
+            activeEncomendaSubcat: 'all',
+            searchQuery: '',
+            cart: [],
+            deliveryType: 'retirada', // 'retirada' | 'delivery'
+            paymentMethod: 'Pix',
+            currentCustomItem: null
+        };
+
+        const WHATSAPP_PHONE = "5585999999999";
+        const INSTAGRAM_USER = "kgcopoesoficial";
+
+        // =========================================================================
+        // 3. INICIALIZAÇÃO E RENDERIZAÇÃO DO CATÁLOGO
+        // =========================================================================
+        document.addEventListener('DOMContentLoaded', () => {
+            loadCartFromStorage();
+            renderCatalog();
+            updateCartUI();
+        });
+
+        function formatCurrency(val) {
+            return val.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+        }
+
+        function setEncomendaSubcat(subcatId) {
+            state.activeEncomendaSubcat = subcatId;
+            renderCatalog();
+        }
+
+        function renderCatalog() {
+            const container = document.getElementById('catalogContainer');
+            const emptyState = document.getElementById('emptyState');
+            
+            container.innerHTML = '';
+            let totalVisibleItems = 0;
+
+            CATALOG_SECTIONS.forEach(section => {
+                if (state.activeCategory !== 'todos' && state.activeCategory !== section.id) {
+                    return;
+                }
+
+                const filteredItems = section.items.filter(item => {
+                    // Filtro por subcategoria nas encomendas (quando não há busca digitada)
+                    if (section.id === 'encomendas' && !state.searchQuery.trim() && state.activeEncomendaSubcat !== 'all') {
+                        if (item.subcat !== state.activeEncomendaSubcat) return false;
+                    }
+
+                    if (!state.searchQuery.trim()) return true;
+                    const q = state.searchQuery.toLowerCase();
+                    return item.name.toLowerCase().includes(q) || 
+                           item.desc.toLowerCase().includes(q) ||
+                           section.title.toLowerCase().includes(q);
+                });
+
+                if (filteredItems.length === 0 && section.id !== 'encomendas') return;
+                if (filteredItems.length === 0 && section.id === 'encomendas' && state.searchQuery.trim()) return;
+
+                totalVisibleItems += filteredItems.length;
+
+                const sectionEl = document.createElement('section');
+                sectionEl.className = 'space-y-4 animate-fade-in';
+
+                const iconColor = section.accent === 'gold' ? 'text-kg-gold' : 'text-kg-red';
+
+                let bannerHTML = '';
+                if (section.showBanner) {
+                    bannerHTML = `
+                        <div class="rounded-2xl bg-gradient-to-r from-amber-950/80 via-zinc-900 to-amber-950/60 gold-border-glow p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div class="space-y-1">
+                                <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-kg-gold">
+                                    <i class="fa-solid fa-crown"></i> Catálogo Completo Sob Encomenda • Pedidos até 23 de Dezembro
+                                </span>
+                                <p class="text-xs sm:text-sm text-zinc-200 font-medium leading-relaxed">
+                                    <strong>Encomendas Especiais de Fim de Ano</strong> • Garanta sua bebida fechada com preço competitivo em Amanari • <strong>Reserva confirmada mediante sinal de 50% via Pix.</strong>
+                                </p>
+                            </div>
+                            <div class="shrink-0 bg-black/40 border border-kg-gold/30 rounded-xl px-3.5 py-2 text-center">
+                                <span class="block text-[10px] uppercase text-zinc-400">Reserva</span>
+                                <span class="text-xs font-extrabold text-kg-gold">50% Sinal Pix</span>
+                            </div>
+                        </div>
+
+                        <!-- Subfiltros das Encomendas -->
+                        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1">
+                            ${ENCOMENDA_SUBCATEGORIES.map(sub => {
+                                const isActive = state.activeEncomendaSubcat === sub.id;
+                                const btnClass = isActive
+                                    ? 'bg-gradient-to-r from-amber-500 to-yellow-500 text-black font-bold border-amber-400 shadow-gold'
+                                    : 'bg-kg-surface text-zinc-300 font-semibold border-kg-border hover:border-kg-gold/50';
+                                return `
+                                    <button onclick="setEncomendaSubcat('${sub.id}')" class="whitespace-nowrap px-3 py-1.5 rounded-xl border text-xs flex items-center gap-1.5 transition ${btnClass}">
+                                        <span>${sub.icon}</span>
+                                        <span>${sub.label}</span>
+                                    </button>
+                                `;
+                            }).join('')}
+                        </div>
+                    `;
+                }
+
+                sectionEl.innerHTML = `
+                    <div class="flex items-end justify-between border-b border-kg-border pb-2">
+                        <div>
+                            <h2 class="font-display text-2xl sm:text-3xl tracking-wide text-white flex items-center gap-2">
+                                <i class="fa-solid ${section.icon} ${iconColor} text-lg sm:text-xl"></i>
+                                ${section.title}
+                            </h2>
+                            <p class="text-xs text-zinc-400">${section.subtitle}</p>
+                        </div>
+                        <span class="text-[11px] font-semibold text-zinc-500 shrink-0 ml-2">${filteredItems.length} ${filteredItems.length === 1 ? 'item' : 'itens'}</span>
+                    </div>
+                    ${bannerHTML}
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+                        ${filteredItems.map(item => renderProductCard(item)).join('')}
+                    </div>
+                `;
+
+                container.appendChild(sectionEl);
+            });
+
+            if (totalVisibleItems === 0) {
+                emptyState.classList.remove('hidden');
+            } else {
+                emptyState.classList.add('hidden');
+            }
+        }
+
+        function renderProductCard(item) {
+            const isGold = item.badgeColor === 'gold' || item.isEncomenda;
+            const cardBorder = isGold ? 'border-kg-gold/30 hover:border-kg-gold/75' : 'border-kg-border hover:border-kg-red/65';
+            
+            let badgeHTML = '';
+            if (item.badge) {
+                const badgeStyle = isGold 
+                    ? 'bg-kg-gold/15 text-kg-gold border-kg-gold/30' 
+                    : 'bg-kg-red/15 text-kg-red border-kg-red/30';
+                badgeHTML = `<span class="inline-block px-2 py-0.5 rounded-md text-[10px] font-bold uppercase tracking-wider border ${badgeStyle}">${item.badge}</span>`;
+            }
+
+            let actionBtnText = 'Adicionar';
+            let actionBtnIcon = 'fa-plus';
+            let actionBtnStyle = 'bg-kg-surface hover:bg-kg-red border-kg-border hover:border-kg-red text-white';
+
+            if (item.type === 'copao') {
+                actionBtnText = 'Personalizar & Adicionar';
+                actionBtnIcon = 'fa-sliders';
+                actionBtnStyle = 'bg-kg-red/15 hover:bg-kg-red border-kg-red/50 hover:border-kg-red text-white';
+            } else if (item.type !== 'simple') {
+                actionBtnText = 'Escolher & Adicionar';
+                actionBtnIcon = 'fa-sliders';
+            } else if (item.isEncomenda) {
+                actionBtnText = 'Reservar Encomenda';
+                actionBtnIcon = 'fa-calendar-check';
+                actionBtnStyle = 'bg-kg-gold/15 hover:bg-amber-500 border-kg-gold/40 hover:border-amber-500 text-kg-goldLight hover:text-black';
+            }
+
+            return `
+                <div class="bg-kg-card border ${cardBorder} rounded-2xl p-4 flex flex-col justify-between gap-3 transition duration-200 group">
+                    <div class="flex items-start justify-between gap-3">
+                        <div class="space-y-1.5 flex-1">
+                            ${badgeHTML}
+                            <h3 class="text-sm sm:text-base font-bold text-zinc-100 group-hover:text-white leading-snug">
+                                ${item.name}
+                            </h3>
+                            <p class="text-xs text-zinc-400 leading-relaxed">
+                                ${item.desc}
+                            </p>
+                        </div>
+                        <div class="w-11 h-11 rounded-2xl bg-kg-surface border border-kg-border flex items-center justify-center text-xl shrink-0">
+                            ${item.icon || '🥤'}
+                        </div>
+                    </div>
+
+                    <div class="pt-2.5 border-t border-kg-border/70 flex items-center justify-between gap-2">
+                        <div>
+                            <span class="text-base sm:text-lg font-extrabold ${item.isEncomenda ? 'text-kg-gold' : 'text-white'}">
+                                ${formatCurrency(item.price)}
+                            </span>
+                            ${item.isEncomenda ? `<span class="block text-[10px] text-zinc-400">Sinal 50%: ${formatCurrency(item.price * 0.5)}</span>` : ''}
+                        </div>
+                        <button onclick="handleItemClick('${item.id}')" class="px-3.5 py-2.5 rounded-xl border text-xs font-bold flex items-center gap-1.5 transition active:scale-95 ${actionBtnStyle}">
+                            <i class="fa-solid ${actionBtnIcon} text-[11px]"></i>
+                            <span>${actionBtnText}</span>
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // =========================================================================
+        // 4. FILTROS E BUSCA
+        // =========================================================================
+        function filterCategory(catId) {
+            state.activeCategory = catId;
+            
+            document.querySelectorAll('.cat-pill').forEach(btn => {
+                const isEncomendaBtn = btn.dataset.cat === 'encomendas';
+                if (btn.dataset.cat === catId) {
+                    if (isEncomendaBtn) {
+                        btn.className = 'cat-pill active whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-amber-500 to-yellow-500 text-black shadow-gold transition';
+                    } else {
+                        btn.className = 'cat-pill active whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-bold bg-kg-red text-white shadow-neon transition';
+                    }
+                } else {
+                    if (isEncomendaBtn) {
+                        btn.className = 'cat-pill whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-semibold bg-kg-card text-kg-gold border border-kg-gold/40 hover:border-kg-gold transition';
+                    } else {
+                        btn.className = 'cat-pill whitespace-nowrap px-3.5 py-2 rounded-xl text-xs font-semibold bg-kg-card text-zinc-300 border border-kg-border hover:border-zinc-600 transition';
+                    }
+                }
+            });
+
+            renderCatalog();
+        }
+
+        function handleSearch(val) {
+            state.searchQuery = val;
+            const clearBtn = document.getElementById('clearSearchBtn');
+            if (val.trim().length > 0) {
+                clearBtn.classList.remove('hidden');
+            } else {
+                clearBtn.classList.add('hidden');
+            }
+            renderCatalog();
+        }
+
+        function clearSearch() {
+            const input = document.getElementById('searchInput');
+            input.value = '';
+            handleSearch('');
+        }
+
+        // =========================================================================
+        // 5. MODAL DE PERSONALIZAÇÃO (COPÃO / DOSE / GELO)
+        // =========================================================================
+        function findProductById(id) {
+            for (const sec of CATALOG_SECTIONS) {
+                const found = sec.items.find(i => i.id === id);
+                if (found) return found;
+            }
+            return null;
+        }
+
+        function handleItemClick(id) {
+            const item = findProductById(id);
+            if (!item) return;
+
+            if (item.type === 'simple') {
+                addItemToCart({
+                    productId: item.id,
+                    name: item.name,
+                    price: item.price,
+                    details: item.isEncomenda ? 'Reserva sob encomenda (Sinal 50% via Pix)' : '',
+                    isEncomenda: !!item.isEncomenda
+                });
+                return;
+            }
+
+            openCustomModal(item);
+        }
+
+        function openCustomModal(item) {
+            state.currentCustomItem = item;
+            const modal = document.getElementById('customModal');
+            const body = document.getElementById('customModalBody');
+            
+            document.getElementById('customModalTitle').textContent = item.name;
+            document.getElementById('customModalDesc').textContent = item.desc;
+            document.getElementById('customModalPrice').textContent = formatCurrency(item.price);
+
+            let html = '';
+
+            if (item.type === 'copao') {
+                let stepNum = 1;
+                const subflavors = DRINK_SUBFLAVORS[item.id];
+
+                // Passo opcional: Sabor da Bebida (Invictus, Brisa Mágica ou Jack James)
+                if (subflavors && subflavors.length > 0) {
+                    html += `
+                        <div class="space-y-2.5">
+                            <label class="text-xs font-bold uppercase tracking-wider text-kg-red block">
+                                ${stepNum}. Escolha o Sabor da Bebida:
+                            </label>
+                            <div class="grid grid-cols-2 gap-2">
+                                ${subflavors.map((flav, idx) => `
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="copaoDrinkFlavor" value="${flav}" ${idx === 0 ? 'checked' : ''} class="peer sr-only">
+                                        <div class="p-2.5 rounded-xl border border-kg-border bg-kg-card peer-checked:border-kg-red peer-checked:bg-kg-red/15 text-xs font-semibold text-zinc-300 peer-checked:text-white flex items-center gap-2 transition">
+                                            <span>🍹</span>
+                                            <span class="truncate">${flav}</span>
+                                        </div>
+                                    </label>
+                                `).join('')}
+                            </div>
+                        </div>
+                    `;
+                    stepNum++;
+                }
+
+                // Escolha do Gelo (Todos os 9 sabores + Gelo Água)
+                html += `
+                    <div class="space-y-2.5">
+                        <label class="text-xs font-bold uppercase tracking-wider text-kg-red block">
+                            ${stepNum}. Escolha o Gelo do Copão (Grátis):
+                        </label>
+                        <div class="grid grid-cols-2 gap-2">
+                            ${ICE_OPTIONS.map((ice, idx) => `
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="copaoIce" value="${ice}" ${idx === 0 ? 'checked' : ''} class="peer sr-only">
+                                    <div class="p-2.5 rounded-xl border border-kg-border bg-kg-card peer-checked:border-kg-red peer-checked:bg-kg-red/15 text-xs font-semibold text-zinc-300 peer-checked:text-white flex items-center gap-2 transition">
+                                        <span>${ice === 'Gelo Água' ? '💧' : '🧊'}</span>
+                                        <span class="truncate">${ice}</span>
+                                    </div>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+                stepNum++;
+
+                // Escolha do Energético (Todos os 8 sabores de Baly + Monster + Red Bull)
+                html += `
+                    <div class="space-y-2.5">
+                        <label class="text-xs font-bold uppercase tracking-wider text-kg-red block">
+                            ${stepNum}. Escolha o Energético:
+                        </label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            ${ENERGY_DRINK_OPTIONS.map((eng, idx) => `
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="copaoEnergy" value="${eng.name}" data-extra="${eng.extra}" ${idx === 0 ? 'checked' : ''} onchange="recalcCustomModalPrice()" class="peer sr-only">
+                                    <div class="p-3 rounded-xl border border-kg-border bg-kg-card peer-checked:border-kg-red peer-checked:bg-kg-red/15 text-xs font-semibold text-zinc-300 peer-checked:text-white flex items-center justify-between transition">
+                                        <span class="truncate pr-1">⚡ ${eng.name}</span>
+                                        <span class="shrink-0 ${eng.extra > 0 ? 'text-kg-gold font-bold' : 'text-zinc-500'}">
+                                            ${eng.extra > 0 ? `+${formatCurrency(eng.extra)}` : 'Incluso'}
+                                        </span>
+                                    </div>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+                stepNum++;
+
+                // Observações
+                html += `
+                    <div class="space-y-1.5">
+                        <label class="text-xs font-bold uppercase tracking-wider text-zinc-400 block">
+                            ${stepNum}. Observações (Opcional):
+                        </label>
+                        <input type="text" id="copaoObs" placeholder="Ex: Pouco gelo, bem doce, capricha no energético..." class="w-full bg-kg-card border border-kg-border focus:border-kg-red rounded-xl px-3.5 py-2.5 text-xs text-white outline-none">
+                    </div>
+                `;
+            } else if (item.type === 'kit') {
+                // Escolha do Sabor do Baly 2L e dos Gelos Saborizados do Kit
+                html += `
+                    <div class="space-y-2.5">
+                        <label class="text-xs font-bold uppercase tracking-wider text-kg-red block">
+                            1. Escolha o Sabor do Baly 2L do Kit:
+                        </label>
+                        <div class="grid grid-cols-2 gap-2">
+                            ${BALY_FLAVORS.map((baly, idx) => `
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="kitBaly" value="${baly}" ${idx === 0 ? 'checked' : ''} class="peer sr-only">
+                                    <div class="p-2.5 rounded-xl border border-kg-border bg-kg-card peer-checked:border-kg-red peer-checked:bg-kg-red/15 text-xs font-semibold text-zinc-300 peer-checked:text-white flex items-center gap-2 transition">
+                                        <span>⚡</span>
+                                        <span class="truncate">${baly}</span>
+                                    </div>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div class="space-y-2.5">
+                        <label class="text-xs font-bold uppercase tracking-wider text-kg-red block">
+                            2. Sabores dos 4 Gelos Saborizados:
+                        </label>
+                        <div class="grid grid-cols-2 gap-2">
+                            ${GELO_UNIT_FLAVORS.map((flavor, idx) => `
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="kitIce" value="${flavor}" ${idx === 0 ? 'checked' : ''} class="peer sr-only">
+                                    <div class="p-2.5 rounded-xl border border-kg-border bg-kg-card peer-checked:border-kg-red peer-checked:bg-kg-red/15 text-xs font-semibold text-zinc-300 peer-checked:text-white flex items-center gap-2 transition">
+                                        <span>🧊</span>
+                                        <span class="truncate">${flavor}</span>
+                                    </div>
+                                </label>
+                            `).join('')}
+                        </div>
+                        <input type="text" id="kitObs" placeholder="Quer misturar os 4 gelos? Escreva aqui (Ex: 2 Morango + 2 Maracujá)" class="w-full bg-kg-card border border-kg-border focus:border-kg-red rounded-xl px-3.5 py-2.5 text-xs text-white outline-none mt-2">
+                    </div>
+                `;
+            } else if (item.type === 'dose-padrao' || item.type === 'dose-whisky-vodka' || item.type === 'dose-premium') {
+                let flavors = DOSE_50ML_PADRAO_FLAVORS;
+                if (item.type === 'dose-whisky-vodka') flavors = DOSE_50ML_WHISKY_VODKA_FLAVORS;
+                if (item.type === 'dose-premium') flavors = DOSE_50ML_PREMIUM_FLAVORS;
+
+                html += `
+                    <div class="space-y-2.5">
+                        <label class="text-xs font-bold uppercase tracking-wider text-kg-red block">
+                            Escolha a bebida da Dose (50ml):
+                        </label>
+                        <div class="grid grid-cols-1 gap-2">
+                            ${flavors.map((drink, idx) => `
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="doseFlavor" value="${drink}" ${idx === 0 ? 'checked' : ''} class="peer sr-only">
+                                    <div class="p-3 rounded-xl border border-kg-border bg-kg-card peer-checked:border-kg-red peer-checked:bg-kg-red/15 text-xs font-semibold text-zinc-300 peer-checked:text-white flex items-center justify-between transition">
+                                        <span>🥃 ${drink} (50ml)</span>
+                                        <span class="text-zinc-400">${formatCurrency(item.price)}</span>
+                                    </div>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            } else if (item.type === 'ice-unit') {
+                html += `
+                    <div class="space-y-2.5">
+                        <label class="text-xs font-bold uppercase tracking-wider text-kg-red block">
+                            Escolha o sabor do Gelo Saborizado (9 opções):
+                        </label>
+                        <div class="grid grid-cols-2 gap-2">
+                            ${GELO_UNIT_FLAVORS.map((flavor, idx) => `
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="iceUnitFlavor" value="${flavor}" ${idx === 0 ? 'checked' : ''} class="peer sr-only">
+                                    <div class="p-2.5 rounded-xl border border-kg-border bg-kg-card peer-checked:border-kg-red peer-checked:bg-kg-red/15 text-xs font-semibold text-zinc-300 peer-checked:text-white flex items-center gap-2 transition">
+                                        <span>🧊</span>
+                                        <span class="truncate">${flavor}</span>
+                                    </div>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            } else if (item.type === 'baly-unit') {
+                html += `
+                    <div class="space-y-2.5">
+                        <label class="text-xs font-bold uppercase tracking-wider text-kg-red block">
+                            Escolha o sabor do Energético Baly 2L (8 opções):
+                        </label>
+                        <div class="grid grid-cols-2 gap-2">
+                            ${BALY_FLAVORS.map((flavor, idx) => `
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="balyUnitFlavor" value="${flavor}" ${idx === 0 ? 'checked' : ''} class="peer sr-only">
+                                    <div class="p-2.5 rounded-xl border border-kg-border bg-kg-card peer-checked:border-kg-red peer-checked:bg-kg-red/15 text-xs font-semibold text-zinc-300 peer-checked:text-white flex items-center gap-2 transition">
+                                        <span>⚡</span>
+                                        <span class="truncate">${flavor}</span>
+                                    </div>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            }
+
+            body.innerHTML = html;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function recalcCustomModalPrice() {
+            const item = state.currentCustomItem;
+            if (!item) return;
+
+            let total = item.price;
+            if (item.type === 'copao') {
+                const selectedEnergy = document.querySelector('input[name="copaoEnergy"]:checked');
+                const extra = selectedEnergy ? parseFloat(selectedEnergy.dataset.extra || 0) : 0;
+                total += extra;
+            }
+            document.getElementById('customModalPrice').textContent = formatCurrency(total);
+        }
+
+        function closeCustomModal() {
+            const modal = document.getElementById('customModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            state.currentCustomItem = null;
+        }
+
+        function confirmCustomAdd() {
+            const item = state.currentCustomItem;
+            if (!item) return;
+
+            let finalPrice = item.price;
+            let details = '';
+
+            if (item.type === 'copao') {
+                const drinkFlavor = document.querySelector('input[name="copaoDrinkFlavor"]:checked')?.value || '';
+                const ice = document.querySelector('input[name="copaoIce"]:checked')?.value || 'Limão';
+                const engEl = document.querySelector('input[name="copaoEnergy"]:checked');
+                const energyName = engEl ? engEl.value : 'Baly Tradicional';
+                const extra = engEl ? parseFloat(engEl.dataset.extra || 0) : 0;
+
+                finalPrice += extra;
+                const obs = document.getElementById('copaoObs')?.value.trim() || '';
+                details = `${drinkFlavor ? `Sabor: ${drinkFlavor} • ` : ''}Gelo: ${ice} • Energético: ${energyName}${obs ? ` • Obs: ${obs}` : ''}`;
+            } else if (item.type === 'kit') {
+                const baly = document.querySelector('input[name="kitBaly"]:checked')?.value || 'Baly Tradicional';
+                const ice = document.querySelector('input[name="kitIce"]:checked')?.value || 'Limão';
+                const obs = document.getElementById('kitObs')?.value.trim() || '';
+                details = `${baly} 2L • 4 Gelos: ${obs ? obs : ice}`;
+            } else if (item.type === 'dose-padrao' || item.type === 'dose-whisky-vodka' || item.type === 'dose-premium') {
+                const drink = document.querySelector('input[name="doseFlavor"]:checked')?.value || '';
+                details = `Bebida: ${drink}`;
+            } else if (item.type === 'ice-unit') {
+                const flavor = document.querySelector('input[name="iceUnitFlavor"]:checked')?.value || 'Limão';
+                details = `Sabor: ${flavor}`;
+            } else if (item.type === 'baly-unit') {
+                const flavor = document.querySelector('input[name="balyUnitFlavor"]:checked')?.value || 'Baly Tradicional';
+                details = `Sabor: ${flavor}`;
+            }
+
+            addItemToCart({
+                productId: item.id,
+                name: item.name,
+                price: finalPrice,
+                details: details,
+                isEncomenda: false
+            });
+
+            closeCustomModal();
+        }
+
+        // =========================================================================
+        // 6. CARRINHO INTELIGENTE (SEPARAÇÃO PRONTA ENTREGA vs ENCOMENDA + SINAL 50%)
+        // =========================================================================
+        function addItemToCart(newItem) {
+            const existingIndex = state.cart.findIndex(
+                c => c.productId === newItem.productId && c.details === newItem.details
+            );
+
+            if (existingIndex > -1) {
+                state.cart[existingIndex].qty += 1;
+            } else {
+                state.cart.push({
+                    uid: Date.now() + Math.random().toString(36).substring(2, 7),
+                    ...newItem,
+                    qty: 1
+                });
+            }
+
+            saveCartToStorage();
+            updateCartUI();
+            showToast(`Adicionado: ${newItem.name}`);
+        }
+
+        function updateItemQty(uid, delta) {
+            const idx = state.cart.findIndex(c => c.uid === uid);
+            if (idx === -1) return;
+
+            state.cart[idx].qty += delta;
+            if (state.cart[idx].qty <= 0) {
+                state.cart.splice(idx, 1);
+            }
+
+            saveCartToStorage();
+            updateCartUI();
+            renderCartItems();
+
+            if (state.cart.length === 0) {
+                closeCartModal();
+            }
+        }
+
+        function updateCartUI() {
+            const bar = document.getElementById('floatingCartBar');
+            const countEl = document.getElementById('floatingCartCount');
+            const totalEl = document.getElementById('floatingCartTotal');
+
+            const totalQty = state.cart.reduce((acc, item) => acc + item.qty, 0);
+            const totalValue = state.cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
+
+            countEl.textContent = totalQty;
+            totalEl.textContent = formatCurrency(totalValue);
+
+            if (totalQty > 0) {
+                bar.classList.remove('translate-y-28', 'opacity-0', 'pointer-events-none');
+                bar.classList.add('translate-y-0', 'opacity-100', 'pointer-events-auto');
+            } else {
+                bar.classList.add('translate-y-28', 'opacity-0', 'pointer-events-none');
+                bar.classList.remove('translate-y-0', 'opacity-100', 'pointer-events-auto');
+            }
+        }
+
+        function openCartModal() {
+            renderCartItems();
+            const modal = document.getElementById('cartModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeCartModal() {
+            const modal = document.getElementById('cartModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function renderCartItems() {
+            const list = document.getElementById('cartItemsList');
+            const summaryBox = document.getElementById('financialSummaryBox');
+
+            if (state.cart.length === 0) {
+                list.innerHTML = `<p class="text-center text-sm text-zinc-400 py-6">Sua sacola está vazia.</p>`;
+                summaryBox.innerHTML = '';
+                return;
+            }
+
+            const prontaEntregaItems = state.cart.filter(i => !i.isEncomenda);
+            const encomendaItems = state.cart.filter(i => i.isEncomenda);
+
+            let html = '';
+
+            // Bloco 1: Pronta Entrega
+            if (prontaEntregaItems.length > 0) {
+                html += `
+                    <div class="space-y-2.5">
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-emerald-400">Pronta Entrega (${prontaEntregaItems.reduce((a, b) => a + b.qty, 0)})</h4>
+                        </div>
+                        ${prontaEntregaItems.map(item => renderSingleCartRow(item, false)).join('')}
+                    </div>
+                `;
+            }
+
+            // Bloco 2: Sob Encomenda
+            if (encomendaItems.length > 0) {
+                html += `
+                    <div class="space-y-2.5 pt-1">
+                        <div class="flex items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-kg-gold"></span>
+                            <h4 class="text-xs font-bold uppercase tracking-wider text-kg-gold">Sob Encomenda — Fim de Ano (${encomendaItems.reduce((a, b) => a + b.qty, 0)})</h4>
+                        </div>
+                        ${encomendaItems.map(item => renderSingleCartRow(item, true)).join('')}
+                    </div>
+                `;
+            }
+
+            list.innerHTML = html;
+
+            // Cálculos financeiros detalhados
+            const subtotalPronta = prontaEntregaItems.reduce((acc, i) => acc + (i.price * i.qty), 0);
+            const subtotalEncomenda = encomendaItems.reduce((acc, i) => acc + (i.price * i.qty), 0);
+            const totalGeral = subtotalPronta + subtotalEncomenda;
+            const sinalPix50 = subtotalEncomenda * 0.5;
+            const restanteEntrega = subtotalEncomenda - sinalPix50;
+
+            let summaryHTML = '';
+            if (subtotalPronta > 0) {
+                summaryHTML += `
+                    <div class="flex justify-between text-zinc-300">
+                        <span>Subtotal Pronta Entrega:</span>
+                        <span class="font-bold text-white">${formatCurrency(subtotalPronta)}</span>
+                    </div>
+                `;
+            }
+            if (subtotalEncomenda > 0) {
+                summaryHTML += `
+                    <div class="flex justify-between text-zinc-300">
+                        <span>Subtotal Sob Encomenda:</span>
+                        <span class="font-bold text-kg-gold">${formatCurrency(subtotalEncomenda)}</span>
+                    </div>
+                    <div class="p-2.5 rounded-xl bg-kg-gold/10 border border-kg-gold/30 space-y-1 my-1">
+                        <div class="flex justify-between text-kg-goldLight font-bold">
+                            <span><i class="fa-brands fa-pix text-emerald-400 mr-1"></i> Sinal de 50% via Pix (Reserva):</span>
+                            <span>${formatCurrency(sinalPix50)}</span>
+                        </div>
+                        <div class="flex justify-between text-zinc-400 text-[11px]">
+                            <span>Restante (50%) na entrega/retirada:</span>
+                            <span>${formatCurrency(restanteEntrega)}</span>
+                        </div>
+                    </div>
+                `;
+            }
+
+            summaryHTML += `
+                <div class="pt-2 border-t border-kg-border flex justify-between items-center text-sm">
+                    <span class="font-bold text-zinc-200">Total Geral do Pedido:</span>
+                    <span class="text-lg font-extrabold text-white">${formatCurrency(totalGeral)}</span>
+                </div>
+            `;
+
+            summaryBox.innerHTML = summaryHTML;
+        }
+
+        function renderSingleCartRow(item, isGold) {
+            const borderClass = isGold ? 'border-kg-gold/35' : 'border-kg-border';
+            const priceColor = isGold ? 'text-kg-gold' : 'text-kg-red';
+            const itemTotal = item.price * item.qty;
+
+            return `
+                <div class="bg-kg-card border ${borderClass} rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                    <div class="space-y-0.5 flex-1">
+                        <h5 class="text-xs sm:text-sm font-bold text-white leading-snug">${item.name}</h5>
+                        ${item.details ? `<p class="text-[11px] text-zinc-400 leading-snug">${item.details}</p>` : ''}
+                        <p class="text-xs font-extrabold ${priceColor} pt-0.5">
+                            ${formatCurrency(itemTotal)}
+                        </p>
+                    </div>
+
+                    <div class="flex items-center gap-2 bg-kg-surface border border-kg-border rounded-xl p-1 shrink-0">
+                        <button onclick="updateItemQty('${item.uid}', -1)" class="w-7 h-7 rounded-lg hover:bg-kg-card text-zinc-300 flex items-center justify-center text-xs">
+                            <i class="fa-solid ${item.qty === 1 ? 'fa-trash-can text-red-400' : 'fa-minus'}"></i>
+                        </button>
+                        <span class="text-xs font-bold w-5 text-center text-white">${item.qty}</span>
+                        <button onclick="updateItemQty('${item.uid}', 1)" class="w-7 h-7 rounded-lg hover:bg-kg-card text-zinc-300 flex items-center justify-center text-xs">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // =========================================================================
+        // 7. MODALIDADE DE ENTREGA, PAGAMENTO E ENVIO DO PEDIDO
+        // =========================================================================
+        function setDeliveryType(type) {
+            state.deliveryType = type;
+            const btnRet = document.getElementById('btnRetirada');
+            const btnDel = document.getElementById('btnDelivery');
+            const addrWrapper = document.getElementById('addressFieldWrapper');
+
+            if (type === 'retirada') {
+                btnRet.className = 'delivery-opt py-2.5 px-3 rounded-xl border border-kg-red bg-kg-red/15 text-white text-xs font-bold flex flex-col items-center gap-1 transition';
+                btnDel.className = 'delivery-opt py-2.5 px-3 rounded-xl border border-kg-border bg-kg-surface text-zinc-400 text-xs font-semibold flex flex-col items-center gap-1 transition';
+                addrWrapper.classList.add('hidden');
+            } else {
+                btnDel.className = 'delivery-opt py-2.5 px-3 rounded-xl border border-kg-red bg-kg-red/15 text-white text-xs font-bold flex flex-col items-center gap-1 transition';
+                btnRet.className = 'delivery-opt py-2.5 px-3 rounded-xl border border-kg-border bg-kg-surface text-zinc-400 text-xs font-semibold flex flex-col items-center gap-1 transition';
+                addrWrapper.classList.remove('hidden');
+            }
+        }
+
+        function setPaymentMethod(method) {
+            state.paymentMethod = method;
+            const changeWrapper = document.getElementById('changeFieldWrapper');
+
+            document.querySelectorAll('.pay-opt').forEach(btn => {
+                if (btn.dataset.pay === method) {
+                    btn.className = 'pay-opt py-2.5 px-2 rounded-xl border border-kg-red bg-kg-red/15 text-white text-xs font-bold text-center transition';
+                } else {
+                    btn.className = 'pay-opt py-2.5 px-2 rounded-xl border border-kg-border bg-kg-surface text-zinc-400 text-xs font-semibold text-center transition';
+                }
+            });
+
+            if (method === 'Dinheiro') {
+                changeWrapper.classList.remove('hidden');
+            } else {
+                changeWrapper.classList.add('hidden');
+            }
+        }
+
+        function buildOrderMessage() {
+            const name = document.getElementById('customerName').value.trim() || 'Cliente';
+            const address = document.getElementById('customerAddress').value.trim();
+            const changeVal = document.getElementById('customerChange').value.trim();
+
+            if (state.deliveryType === 'delivery' && !address) {
+                showToast('Por favor, informe seu endereço em Amanari.', 'error');
+                document.getElementById('customerAddress').focus();
+                return null;
+            }
+
+            const prontaItems = state.cart.filter(i => !i.isEncomenda);
+            const encomendaItems = state.cart.filter(i => i.isEncomenda);
+
+            let lines = [];
+            lines.push(`👑 *NOVO PEDIDO — KG COPÕES* 👑`);
+            lines.push(`👤 *Cliente:* ${name}`);
+            lines.push(`==============================`);
+
+            let subtotalPronta = 0;
+            let subtotalEncomenda = 0;
+
+            if (prontaItems.length > 0) {
+                lines.push(`🟢 *ITENS PRONTA ENTREGA:*`);
+                prontaItems.forEach(item => {
+                    const sub = item.price * item.qty;
+                    subtotalPronta += sub;
+                    lines.push(`▪ *${item.qty}x ${item.name}* — ${formatCurrency(sub)}`);
+                    if (item.details) {
+                        lines.push(`   _${item.details}_`);
+                    }
+                });
+                lines.push(`Subtotal Pronta Entrega: *${formatCurrency(subtotalPronta)}*`);
+                lines.push(`------------------------------`);
+            }
+
+            if (encomendaItems.length > 0) {
+                lines.push(`🟡 *ITENS SOB ENCOMENDA (FIM DE ANO):*`);
+                encomendaItems.forEach(item => {
+                    const sub = item.price * item.qty;
+                    subtotalEncomenda += sub;
+                    lines.push(`▪ *${item.qty}x ${item.name}* — ${formatCurrency(sub)}`);
+                });
+                const sinal50 = subtotalEncomenda * 0.5;
+                lines.push(`Subtotal Encomenda: *${formatCurrency(subtotalEncomenda)}*`);
+                lines.push(`💎 *Sinal de 50% via Pix (Reserva): ${formatCurrency(sinal50)}*`);
+                lines.push(`📦 *Restante (50%) na entrega: ${formatCurrency(sinal50)}*`);
+                lines.push(`------------------------------`);
+            }
+
+            const totalGeral = subtotalPronta + subtotalEncomenda;
+            lines.push(`💰 *TOTAL GERAL:* ${formatCurrency(totalGeral)}`);
+            
+            let payLine = `💳 *Pagamento:* ${state.paymentMethod}`;
+            if (state.paymentMethod === 'Dinheiro' && changeVal) {
+                payLine += ` (Troco: ${changeVal})`;
+            }
+            lines.push(payLine);
+            
+            if (state.deliveryType === 'retirada') {
+                lines.push(`📍 *Modalidade:* Retirada no Espetinho do Mardônio (Próx. à ponte, Amanari)`);
+            } else {
+                lines.push(`🛵 *Modalidade:* Delivery em Amanari`);
+                lines.push(`🏠 *Endereço:* ${address}`);
+            }
+
+            return lines.join('\n');
+        }
+
+        function sendOrderWhatsApp() {
+            const msg = buildOrderMessage();
+            if (!msg) return;
+
+            const encoded = encodeURIComponent(msg);
+            const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encoded}`;
+            window.open(url, '_blank');
+        }
+
+        function copyOrderForDirect() {
+            const msg = buildOrderMessage();
+            if (!msg) return;
+
+            const cleanText = msg.replace(/\*/g, '').replace(/_/g, '');
+            const tempTextArea = document.createElement('textarea');
+            tempTextArea.value = cleanText;
+            document.body.appendChild(tempTextArea);
+            tempTextArea.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempTextArea);
+
+            showToast('Pedido copiado! Abrindo Direct @kgcopoesoficial...');
+            setTimeout(() => {
+                window.open(`https://ig.me/m/${INSTAGRAM_USER}`, '_blank');
+            }, 900);
+        }
+
+        // =========================================================================
+        // 8. NOTIFICAÇÕES E ARMAZENAMENTO LOCAL
+        // =========================================================================
+        function showToast(message, type = 'success') {
+            const toast = document.getElementById('toast');
+            const msgEl = document.getElementById('toastMessage');
+            const iconEl = document.getElementById('toastIcon');
+
+            msgEl.textContent = message;
+            if (type === 'error') {
+                iconEl.className = 'fa-solid fa-circle-exclamation text-kg-red text-base';
+            } else {
+                iconEl.className = 'fa-solid fa-circle-check text-emerald-400 text-base';
+            }
+
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 2800);
+        }
+
+        function saveCartToStorage() {
+            try {
+                localStorage.setItem('kg_copoes_catalog_v2', JSON.stringify(state.cart));
+            } catch (e) {}
+        }
+
+        function loadCartFromStorage() {
+            try {
+                const saved = localStorage.getItem('kg_copoes_catalog_v2');
+                if (saved) {
+                    state.cart = JSON.parse(saved);
+                }
+            } catch (e) {}
+        }
+    </script>
+</body>
+</html>
